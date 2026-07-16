@@ -1,0 +1,17 @@
+[project]
+name = "isao"
+version = "0.0.1"
+description = "Industrial Screen-Aware Operator Assistant vision viability evaluation"
+requires-python = ">=3.11"
+dependencies = [
+    "pydantic>=2.0",
+]
+
+[project.optional-dependencies]
+anthropic = ["anthropic>=0.40"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.unittest]
+start-directory = "tests"
